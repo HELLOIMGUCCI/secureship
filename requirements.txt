@@ -1,0 +1,6 @@
+# INTENTIONALLY VULNERABLE pins for the "before" demo.
+# urllib3 1.26.4 and requests 2.25.1 have known CVEs that pip-audit and Trivy report.
+Flask==3.0.3
+gunicorn==23.0.0
+requests==2.25.1
+urllib3==1.26.4
